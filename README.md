@@ -11,12 +11,11 @@
 - [《Spring源码深度解析》](https://item.jd.com/12506664.html)
 - [《精通Spring 4.x —— 企业应用开发实战》](https://item.jd.com/10062905219396.html)
 
->小傅哥，一线互联网 Java 工程师、架构师，开发过交易、营销类项目，实现过运营、活动类项目，设计过中间件，组织过系统重构，编写过技术专利。不仅从事业务系统的开发工作，也经常做一些字节码插桩类的设计和实现，对架构的设计和落地有丰富的经验。在热衷于Java语言的同时，也喜欢研究中继器、I/O板卡、C#和PHP，是一个技术活跃的折腾者。
->[:pencil2: 虫洞 · 科技栈，博主](https://bugstack.cn)，[:blue_book: 《重学Java设计模式》图书作者](https://item.jd.com/13218336.html)
+>
 
 <br/>
 <div align="center">
-    <a href="https://bugstack.cn" style="text-decoration:none"><img src="https://bugstack.cn/images/system/CodeGuide-LOGO.png?raw=true" width="256px"></a>
+    <a href="https://bugstack.cn" style="text-decoration:none"></a>
 </div>
 <br/>
 
@@ -36,9 +35,8 @@
             <td align=“center">关注 </td>
         </tr>
         <tr>
-            <td align=“center"><img src="https://bugstack.cn/images/personal/fustack.png" width="128px"></td>
-            <td align=“center"><img src="https://bugstack.cn/images/personal/qrcode.png" width="128px"></td>
-        </tr>
+     
+​        </tr>
     </table>
 </div>
 <br/>  
@@ -49,8 +47,8 @@
   		<tbody>
             <tr>
                <td align="center" valign="middle">
-                <a href="https://t.zsxq.com/jAi2nUf"><img src="https://bugstack.cn/images/system/CodeGuide-xingqiu-2.png"></a>
-              </td>       
+      
+​              </td>       
             </tr>
   		</tbody>
 	</table>
@@ -108,50 +106,7 @@
 - [x] [`难度【★★★☆☆】第 14 章：笑傲江湖，通过注解配置和包自动扫描的方式完成Bean对象的注册`](https://mp.weixin.qq.com/s/1BWMc9sYUB9-uz2w7TZWmw)
 - [x] [`难度【★★★☆☆】第 15 章：万人之敌，通过注解给属性注入配置和Bean对象`](https://mp.weixin.qq.com/s/GNLA10AimmxUSZ0VoDI_xA)
 
-## :books: 我的书籍
 
-#### - [小傅哥的《重学 Java 设计模式》](https://item.jd.com/13218336.html) ⭐⭐⭐⭐
-
->本书是作者`小傅哥`，投入50天时间，从互联网实际业务开发中抽离出，交易、营销、秒杀、中间件、源码等22个真实业务场景，编写了18万字271页的实战型Java编程资料。如果书中含有不易理解的内容，一定是作者在编写的过程中缺少必要的描述和严格的校准，感谢把你的意见或者疑问提交给我，也欢迎与我多一些交互，互相进步共同成长。
-
-#### - [小傅哥的《SpringBoot 中间件设计和开发》](https://juejin.cn/book/6940996508632219689) ⭐⭐⭐⭐⭐
->全网唯一一次手把手教你造轮子、写中间件，因为这样的技术离P7最近、离架构师最近、离高薪资最近！小册16个中间件实现，包括测试工程等共计30个代码库，每一章节都会对应有一个中间件的设计和实现，为了便于读者快速有效的学习小册中的技术内容，在小册的每一章节中都涵盖；开篇引导、需求背景、方案设计、技术实现、测试验证和文末总结。
-
-#### - [小傅哥的《Java 面经手册》](https://download.csdn.net/download/Yao__Shun__Yu/14932325) ⭐⭐⭐⭐
-
->全书共计 5 章 29 节，417页11.5万字，耗时 4 个月完成。涵盖数据结构、算法逻辑、并发编程、JVM以及简历和互联网大厂面试等内容。但此书并不是单纯的面试题，也不是内卷八股文。而是从一个单纯的和程序员有关的数学知识点开始，深入讲解 Java 的核心技术。并且每一章节都配有实践验证的源码，可以对照着一起撸才更有感觉！
-
-#### - [小傅哥的《字节码编程》](http://book.bugstack.cn/#s/51Es_z_Q) ⭐⭐⭐
-
->让人怪不好意思的，说是出书有点膨胀，毕竟这不是走出版社的流程，选题、组稿、编著、审读、加工到出版发行。但全书共计107页，11万7千字，20个章节涵盖三个字节码框架(ASM、Javassist、Byte-budy)和JavaAgent使用并附带整套案例源码！
-
-
-## :paw_prints: 问题交流
-
-![](https://github.com/fuzhengwei/small-spring/blob/main/docs/assets/img/bugstack-md.png?raw=true)
-
-<br/>
-<div align="center">
-    <a href="https://github.com/fuzhengwei/CodeGuide">关注小傅哥，你可以学到的更多！</a>
-</div>
-<br/>  
-
-- **问题反馈**：
-  1. [图3-2问题](https://github.com/fuzhengwei/small-spring/issues/9) 
-  2. [可以增加一些循环依赖处理吗? ](https://github.com/fuzhengwei/small-spring/issues/6)
-  3. [通过一次读者反馈，引出对 AspectJ 的介绍](https://github.com/fuzhengwei/small-spring/issues/4)
-
-- **加群交流**
-
-    本群的宗旨是给大家提供一个良好的技术学习交流平台，所以杜绝一切广告！由于微信群人满 100 之后无法加入，请扫描下方二维码先添加作者 “小傅哥” 微信(fustack)，备注：`Spring学习加群`。
-    
-    <img src="https://bugstack.cn/images/personal/fustack.png" width="180" height="180"/>
-
-- **公众号(bugstack虫洞栈)**
-
-    沉淀、分享、成长，专注于原创专题案例，以最易学习编程的方式分享知识，让自己和他人都能有所收获。目前已完成的专题有；Netty4.x实战专题案例、用Java实现JVM、基于JavaAgent的全链路监控、手写RPC框架、DDD专题案例、源码分析等。
-    
-    <img src="https://bugstack.cn/images/personal/qrcode.png" width="180" height="180"/>
 
 ## :tulip: 参考资料
 
